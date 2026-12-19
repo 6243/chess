@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chess Coach</title>
+<style>body{margin:0;background:#F6F1E7;color:#2B2A26;font:17px/1.5 -apple-system,'Segoe UI',Arial,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center}b{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:16px;background:#1E4D3A;color:#F6F1E7;font:700 30px Georgia,serif}a{color:#1E4D3A;font-weight:600}</style>
+<script>
+// Forwards to the app and keeps the part after # (which exercise to open). Only ever goes to this one address.
+var app = 'https://chesscoach-beta.sebasgerards.workers.dev', h = location.hash;
+location.replace(h === '#book' ? app + '/book' : app + '/' + (/^#[\w\/~-]+$/.test(h) ? h : ''));
+</script>
+</head>
+<body><main><b>Cc</b><p>Opening Chess Coach…</p><p><a href="https://chesscoach-beta.sebasgerards.workers.dev/">Open the app</a></p></main></body>
+</html>
